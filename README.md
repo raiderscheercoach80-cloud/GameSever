@@ -1,36 +1,36 @@
-# Custom Node.js Game Server Starter
-
-## Requirements
-- Node.js 18 or newer
-- npm
-
-## Install and run
-```bash
-npm install
-npm start
-```
-Open `http://localhost:3000/health` to confirm the server is running.
-Type `help` in the same terminal for commands.
-
-## Example commands
-```text
-status
-bp enable
-bp grant-xp player123 2500
-bp player player123
-shop list
-bot spawn PracticeBot
-skins add neon-scout Neon Scout
-weapons add pulse-rifle Pulse Rifle
-map list
-map load starter-island
-bus start
-arena lategame
-arena restart
-save
-```
-
-## Player client connection example
+                                                                                                                                            # Custom Node.js Game Server Starter
+                                                                                                                                            
+                                                                                                                                            ## Requirements
+                                                                                                                                            - Node.js 18 or newer
+                                                                                                                                            - npm
+                                                                                                                                            
+                                                                                                                                            ## Install and run
+                                                                                                                                            ```bash
+                                                                                                                                            npm install
+                                                                                                                                            npm start
+                                                                                                                                            ```
+                                                                                                                                            Open `http://localhost:3000/health` to confirm the server is running.
+                                                                                                                                            Type `help` in the same terminal for commands.
+                                                                                                                                            
+                                                                                                                                            ## Example commands
+                                                                                                                                            ```text
+                                                                                                                                            status
+                                                                                                                                            bp enable
+                                                                                                                                            bp grant-xp player123 2500
+                                                                                                                                            bp player player123
+                                                                                                                                            shop list
+                                                                                                                                            bot spawn PracticeBot
+                                                                                                                                            skins add neon-scout Neon Scout
+                                                                                                                                            weapons add pulse-rifle Pulse Rifle
+                                                                                                                                            map list
+                                                                                                                                            map load starter-island
+                                                                                                                                            bus start
+                                                                                                                                            arena lategame
+                                                                                                                                            arena restart
+                                                                                                                                            save
+                                                                                                                                            ```
+                                                                                                                                            
+                                                                                                                                            ## Player client connection example
 Install `socket.io-client` in your game client, then:
 ```js
 import { io } from "socket.io-client";
